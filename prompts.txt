@@ -1,0 +1,89 @@
+## Prompt Original
+
+> Revisa el proyecto tracker_dumbbell y migra el código completo a tracker_dumbbell_react. Transforma el HTML, CSS y JS vanilla en componentes de React, utilizando Tailwind CSS y librerías como shadcn/ui. Incluye la creación de un archivo README que documente el prompt original y tu respuesta. Antes de proceder, genera un plan detallado para realizar estos cambios.
+
+## Prompt de Implementación de Accesibilidad
+
+> Neceisto que en el nav al lado de el boton empezar necesito un boton de accsibilidad el cual tenga la opcion de agrandar el tamaño de todas las letras y el color de modo claro a oscuro necesito un plan completo para esta implementacion a demas este prompt agregalo a el readme
+
+---
+
+User: Neceisto que en el nav al lado de el boton empezar necesito un boton de accsibilidad el cual tenga la opcion de agrandar el tamaño de todas las letras y el color de modo claro a oscuro necesito un plan completo para esta implementacion a demas este prompt agregalo a el readme
+
+Bot: Claro, aquí tienes un plan detallado para implementar el botón de accesibilidad.
+
+Primero, agregaré tu solicitud al archivo `README.md`.
+
+A continuación, te presento el plan de implementación.
+
+## Plan: Implementar Botón de Accesibilidad
+
+Este plan detalla los pasos para agregar un botón de accesibilidad en la barra de navegación. Este botón permitirá a los usuarios aumentar el tamaño de la fuente y cambiar entre un tema claro y oscuro para mejorar la legibilidad y la experiencia de usuario.
+
+**Fases**
+1.  **Crear Contexto de Accesibilidad**: Se creará un contexto de React para gestionar el estado del tema (claro/oscuro) y el tamaño de la fuente (normal/grande) de forma global en la aplicación.
+2.  **Definir Estilos de Tema y Fuente**: Se agregarán variables CSS para manejar los colores del tema y los tamaños de fuente. Esto permitirá cambiar la apariencia de la aplicación dinámicamente.
+3.  **Integrar Botón de Accesibilidad**: Se creará un nuevo componente para el botón de accesibilidad y se integrará en la barra de navegación existente.
+4.  **Aplicar Estilos Globales**: Se envolverá la aplicación principal con el proveedor de contexto de accesibilidad para que los cambios de tema y fuente se apliquen en todas las páginas.
+
+**Archivos Relevantes**
+*   `src/pages/LandingPage.jsx`: Aquí se integrará el componente del botón de accesibilidad en la barra de navegación.
+*   `src/index.css`: Se añadirán las variables CSS para los temas y tamaños de fuente.
+*   `src/main.jsx`: Se envolverá el componente `App` con el `AccessibilityProvider`.
+*   `src/components/ui/AccessibilityButton.jsx`: (Archivo a crear) Componente que contendrá la lógica y la interfaz del botón de accesibilidad.
+*   `src/context/AccessibilityContext.jsx`: (Archivo a crear) Contendrá el `Context` y `Provider` para manejar el estado de la accesibilidad.
+
+**Verificación**
+1.  Verificar que el botón de accesibilidad aparezca en la barra de navegación junto al botón "Empezar".
+2.  Al hacer clic en el botón, se debe mostrar un menú con las opciones "Aumentar Letra" y "Cambiar Tema".
+3.  Al hacer clic en "Aumentar Letra", el tamaño de todo el texto en la aplicación debe aumentar. Un segundo clic debe devolverlo al tamaño normal.
+4.  Al hacer clic en "Cambiar Tema", el esquema de colores de la aplicación debe cambiar de claro a oscuro, y viceversa.
+5.  Las configuraciones de accesibilidad seleccionadas deben persistir al recargar la página o navegar a otras secciones.
+
+**Decisiones**
+*   Se utilizará `localStorage` para que las preferencias de accesibilidad del usuario se mantengan entre sesiones.
+*   El botón de accesibilidad será un menú desplegable para mantener la barra de navegación limpia y organizada.
+
+¿Te parece bien este plan para proceder con la implementación?
+
+---
+
+User: Start implementation
+
+Bot: (Realiza una serie de llamadas a herramientas para crear y modificar los siguientes archivos: `src/context/AccessibilityContext.jsx`, `src/components/ui/AccessibilityButton.jsx`, `src/index.css`, `src/main.jsx`, `src/pages/LandingPage.jsx`, `README.md`)
+
+La implementación del botón de accesibilidad ha sido completada. He seguido todos los pasos del plan que te presenté.
+
+1.  **Contexto de Accesibilidad**: Se ha creado `src/context/AccessibilityContext.jsx` para manejar el estado del tema y el tamaño de la fuente.
+2.  **Botón de Accesibilidad**: El componente `src/components/ui/AccessibilityButton.jsx` ha sido creado y contiene los botones para cambiar el tema y el tamaño de la fuente.
+3.  **Estilos CSS**: Se han añadido los estilos necesarios en `src/index.css` para los temas claro/oscuro y los tamaños de fuente normal/grande.
+4.  **Proveedor de Contexto**: La aplicación principal en `src/main.jsx` ha sido envuelta con el `AccessibilityProvider`.
+5.  **Integración en la Página Principal**: El `AccessibilityButton` ha sido añadido a la barra de navegación en `src/pages/LandingPage.jsx`.
+6.  **Actualización del README**: Tu solicitud ha sido añadida al archivo `README.md`.
+
+Ahora deberías ver el botón de accesibilidad en la barra de navegación. Puedes probar a cambiar el tema y el tamaño de la fuente. Las preferencias se guardarán en el almacenamiento local de tu navegador.
+
+Si tienes alguna otra pregunta o necesitas más cambios, no dudes en decírmelo.
+
+---
+
+User: tiene que ser solo un boton con un icono que yo agregare que es el de accesibilidad en azul y cuando lo aprito se habre el menu con las opciones y no puedo cambiar el tema y para cambiarlo seran dos botones uno de sol y uno de luna para cambiar de tma claro a oscuro y cuando aprte cambiar tamañi de letra sera un tipo input como subida de volumen que podre cambiar de mas a menos
+
+Bot: (Instala `lucide-react` y modifica `src/context/AccessibilityContext.jsx`, `src/components/ui/AccessibilityButton.jsx`, `src/index.css`)
+
+Entendido. He realizado los cambios que solicitaste.
+
+Aquí está el resumen de lo que he hecho:
+
+1.  **Instalé `lucide-react`**: Para poder usar los iconos que mencionaste.
+2.  **Actualicé el `AccessibilityContext`**: Ahora maneja el tamaño de la fuente como un valor numérico que se puede ajustar con el control deslizante.
+3.  **Modifiqué el `AccessibilityButton`**:
+    *   Ahora es un solo botón con el icono de accesibilidad en azul.
+    *   Al hacer clic, se abre un menú desplegable.
+    *   Dentro del menú, hay dos botones (sol y luna) para cambiar entre el tema claro y oscuro.
+    *   También hay un control deslizante (`range input`) para ajustar el tamaño de la fuente.
+4.  **Ajusté el CSS**: Eliminé las clases `body.normal` y `body.large` y en su lugar, el tamaño de la fuente se aplica directamente al `<html>` a través de JavaScript, lo que permite un ajuste más dinámico.
+
+Ahora deberías ver un único botón de accesibilidad con el icono. Al hacer clic, se desplegará el menú con las opciones de tema y tamaño de fuente como lo describiste.
+
+---
