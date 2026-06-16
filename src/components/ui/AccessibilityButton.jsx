@@ -2,8 +2,8 @@
 import { useContext, useState } from 'react';
 import { AccessibilityContext } from '../../context/AccessibilityContext';
 import { Button } from './button';
-import { Sun, Moon, Accessibility } from 'lucide-react';
-
+import { Sun, Moon } from 'lucide-react';
+import { FaUniversalAccess } from 'react-icons/fa';
 const AccessibilityButton = () => {
     const { theme, toggleTheme, fontSize, setFontSize } = useContext(AccessibilityContext);
     const [isOpen, setIsOpen] = useState(false);
@@ -11,7 +11,7 @@ const AccessibilityButton = () => {
     return (
         <div className="relative">
             <Button variant="outline" size="icon" onClick={() => setIsOpen(!isOpen)}>
-                <Accessibility className="h-6 w-6 text-blue-500" />
+                <FaUniversalAccess className="h-6 w-6 text-blue-500" />
             </Button>
             {isOpen && (
                 <div className="absolute right-0 mt-2 w-48 bg-white dark:bg-gray-800 border rounded-md shadow-lg">
