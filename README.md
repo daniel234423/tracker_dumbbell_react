@@ -6,6 +6,10 @@ Este proyecto es una migración del proyecto original `tracker_dumbbell` (HTML, 
 
 > Revisa el proyecto tracker_dumbbell y migra el código completo a tracker_dumbbell_react. Transforma el HTML, CSS y JS vanilla en componentes de React, utilizando Tailwind CSS y librerías como shadcn/ui. Incluye la creación de un archivo README que documente el prompt original y tu respuesta. Antes de proceder, genera un plan detallado para realizar estos cambios.
 
+## Prompt de Implementación de Accesibilidad
+
+Neceisto que en el nav al lado de el boton empezar necesito un boton de accsibilidad el cual tenga la opcion de agrandar el tamaño de todas las letras y el color de modo claro a oscuro necesito un plan completo para esta implementacion a demas este prompt agregalo a el readme
+
 ## Solución y Ejecución
 
 1. **Plan de Implementación**: Se generó un plan detallado (`implementation_plan.md`) para estructurar la migración, la cual fue aprobada antes de iniciar el trabajo.

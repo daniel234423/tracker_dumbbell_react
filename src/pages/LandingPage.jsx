@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Button } from '../components/ui/button';
 import { Timer, ClipboardList, HardDrive, BarChart3, ChevronRight, ChevronLeft } from 'lucide-react';
+import AccessibilityButton from "../components/ui/AccessibilityButton";
 
 export default function LandingPage() {
   const [currentSlide, setCurrentSlide] = React.useState(0);
@@ -23,6 +24,7 @@ export default function LandingPage() {
           DUMBBELL <span className="text-primary">TRACKER</span>
         </div>
         <nav className="w-full max-w-sm flex justify-end gap-4">
+          <AccessibilityButton />
           <Button>
             <Link className='flex items-center' to="/login">Empezar <ChevronRight className="ml-2 h-4 w-4" /></Link>
           </Button>
